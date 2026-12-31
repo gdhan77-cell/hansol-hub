@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="명리, 책, 시낭송, 창작 도구까지 한솔의 공개 웹앱을 한눈에 보고 바로 여는 통합 안내 허브">
+  <title>한솔 웹앱 허브</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <p class="brand">한솔 웹앱 허브</p>
+      <div class="header-actions">
+        <a id="homeLink" class="home-link" href="https://hansoltalk.kr/" target="_blank" rel="noopener noreferrer">한솔 토크 살롱</a>
+        <button id="themeToggle" class="theme-toggle" type="button">🌙 어둡게</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="heroTitle">
+      <p class="kicker" lang="en">HANSOL WEB APPS</p>
+      <h1 id="heroTitle">한솔 웹앱 허브</h1>
+      <div class="hero-side">
+        <p class="hero-intro">명리와 책, 시낭송과 창작 도구까지. 한솔의 공개 웹앱을 한눈에 보고 바로 엽니다.</p>
+        <p id="heroStats" class="hero-stats"></p>
+      </div>
+    </section>
+
+    <section class="finder" aria-label="앱 찾기">
+      <div class="wrap finder-inner">
+        <div class="search" role="search">
+          <label for="searchInput">앱 검색</label>
+          <div class="search-row">
+            <input id="searchInput" type="search" placeholder="앱 이름이나 기능으로 찾기" autocomplete="off" enterkeyhint="search">
+            <button id="searchClear" type="button" aria-label="검색어 지우기" hidden>지우기</button>
+          </div>
+        </div>
+        <div id="categoryFilter" class="category-filter" role="group" aria-label="분류 필터"></div>
+      </div>
+    </section>
+
+    <section class="results wrap" aria-labelledby="resultsTitle">
+      <h2 id="resultsTitle" class="visually-hidden">앱 목록</h2>
+      <p id="resultCount" class="result-count" aria-live="polite"></p>
+      <noscript><p class="notice">앱 목록을 보려면 브라우저 설정에서 자바스크립트를 켜 주세요.</p></noscript>
+      <div id="appGrid" class="app-grid"></div>
+      <div id="emptyState" class="empty-state" hidden>
+        <p>조건에 맞는 앱이 없습니다. 검색어를 지우거나 다른 분류를 골라 보세요.</p>
+        <button id="resetFilters" type="button">전체 보기</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <h2>이용 안내</h2>
+      <div id="policyNote" class="policy-note">
+        <p>베타 특가: 2027년 2월 28일까지 — 한솔 명리 AI 사주 베타 30명 50% 특가 24,500원.</p>
+        <p>환불 규정: 환불은 요청일부터 3영업일 이내 처리하는 것을 기준으로 합니다. 자세한 내용은 각 앱의 안내를 따라 주세요.</p>
+        <p>민감정보 미노출: 이 허브에는 집 주소·연락처·비밀번호·API 키를 싣지 않습니다.</p>
+      </div>
+      <div class="footer-end">
+        <a id="footerHomeLink" href="https://hansoltalk.kr/" target="_blank" rel="noopener noreferrer">한솔 토크 살롱으로 돌아가기</a>
+        <p class="copyright">© 한솔 토크 살롱 · 한솔 한경동</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
